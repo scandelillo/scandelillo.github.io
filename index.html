@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santiago Romero Alzate — Desarrollador Unity Jr</title>
+<meta name="description" content="Portafolio de Santiago Romero Alzate, desarrollador Unity Jr. Proyectos, habilidades y contacto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="nav">
+  <a href="#top" class="nav__name">Santiago<span>.</span>Romero</a>
+  <nav class="nav__links" aria-label="Navegación principal">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contacto" class="nav__cta">Contacto</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">Desarrollador Unity · Jr Programmer</p>
+      <h1 class="hero__title">Diseño mecánicas de juego,<br> un impulso a la vez.</h1>
+      <p class="hero__lead">
+        Estudiante del curso Unity Jr Programmer, construyendo juegos 2D
+        desde cero: física de colisiones, spawn de objetos, power-ups
+        e IA básica de enemigos. Cada proyecto es un nuevo intento de
+        subir un poco más alto sin explotar en el intento.
+      </p>
+      <div class="hero__actions">
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+        <a href="mailto:scandelillo@gmail.com" class="btn btn--ghost">Escribirme</a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <svg viewBox="0 0 420 460" class="trajectory-svg" id="trajectorySvg">
+        <path id="arcPath" class="trajectory-path" d="M 60 420 C 40 320, 160 300, 150 220 C 140 140, 260 140, 250 60"/>
+        <!-- waypoints -->
+        <g class="waypoint waypoint--coin" transform="translate(150,220)">
+          <circle r="12"/>
+          <text x="0" y="4">$</text>
+        </g>
+        <g class="waypoint waypoint--bomb" transform="translate(190,170)">
+          <circle r="11"/>
+          <text x="0" y="4">!</text>
+        </g>
+        <g class="waypoint waypoint--coin" transform="translate(215,105)">
+          <circle r="12"/>
+          <text x="0" y="4">$</text>
+        </g>
+        <!-- balloon -->
+        <g id="balloon" class="balloon" transform="translate(60,420)">
+          <ellipse cx="0" cy="-18" rx="22" ry="26"/>
+          <path d="M -6 6 L -3 18 L 3 18 L 6 6 Z" class="balloon__basket"/>
+          <line x1="-14" y1="2" x2="-3" y2="18" class="balloon__string"/>
+          <line x1="14" y1="2" x2="3" y2="18" class="balloon__string"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section">
+    <p class="eyebrow">01 · Quién soy</p>
+    <div class="about">
+      <h2 class="section__title">Sobre mí</h2>
+      <div class="about__body">
+        <p>
+          Soy Santiago Romero Alzate y estoy formándome como desarrollador
+          de videojuegos con Unity a través del bootcamp de Generation.
+          Me interesa la parte de gameplay: la física que hace que algo
+          se sienta bien al controlarlo, la lógica detrás de un enemigo
+          que reacciona, el balance entre riesgo y recompensa de una
+          mecánica sencilla.
+        </p>
+        <p>
+          Aprendo construyendo: prototipos pequeños, con errores incluidos,
+          que depuro hasta que funcionan como los imaginé. Ahora mismo
+          estoy dando el salto de mecánicas simples a un juego con más
+          piezas moviéndose a la vez.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="section">
+    <p class="eyebrow">02 · Lo que he construido</p>
+    <h2 class="section__title">Proyectos</h2>
+
+    <div class="projects">
+
+      <article class="project-card">
+        <div class="project-card__tag project-card__tag--done">Terminado</div>
+        <h3 class="project-card__title">Globo Flotante</h3>
+        <p class="project-card__desc">
+          Un globo que sube con impulso, debe esquivar bombas y recolectar
+          monedas en el camino. El proyecto insignia de mi paso por el
+          curso: mecánicas de física, spawn de obstáculos y recompensas,
+          y control de dificultad progresiva.
+        </p>
+        <ul class="project-card__features">
+          <li><span class="dot dot--coin"></span> Recolección de monedas</li>
+          <li><span class="dot dot--bomb"></span> Obstáculos que hay que esquivar</li>
+          <li><span class="dot dot--impulse"></span> Control por impulso físico</li>
+        </ul>
+        <div class="project-card__links">
+          <a href="https://scandelillo.itch.io/globo-flotante" target="_blank" rel="noopener noreferrer" class="btn btn--small btn--primary">
+            Jugar en itch.io ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card project-card--wip">
+        <div class="project-card__tag project-card__tag--wip">En desarrollo</div>
+        <h3 class="project-card__title">Juego de Fútbol</h3>
+        <p class="project-card__desc">
+          Mi proyecto actual: un juego de fútbol construido dentro del
+          curso Unity Jr Programmer. Todavía no está pulido, pero ya
+          tiene lógica de colisiones, spawn de balón, power-ups y una
+          IA de enemigo que aumenta de velocidad de forma progresiva,
+          además de un dash como mecánica extra.
+        </p>
+        <ul class="project-card__features">
+          <li><span class="dot dot--impulse"></span> Física de colisiones del balón</li>
+          <li><span class="dot dot--coin"></span> Power-ups en juego</li>
+          <li><span class="dot dot--bomb"></span> IA de rival con dificultad progresiva</li>
+        </ul>
+        <div class="project-card__links">
+          <span class="wip-note">Trabajo en curso — vuelve pronto por la jugada completa.</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="section">
+    <p class="eyebrow">03 · Con qué trabajo</p>
+    <h2 class="section__title">Habilidades</h2>
+
+    <div class="skills">
+      <div class="skills__group">
+        <h3>Motor y lenguaje</h3>
+        <div class="chips">
+          <span class="chip">Unity</span>
+          <span class="chip">C#</span>
+          <span class="chip">WebGL Export</span>
+        </div>
+      </div>
+      <div class="skills__group">
+        <h3>Mecánicas de gameplay</h3>
+        <div class="chips">
+          <span class="chip">Física de colisiones</span>
+          <span class="chip">Spawn de objetos</span>
+          <span class="chip">Power-ups</span>
+          <span class="chip">IA básica de enemigos</span>
+          <span class="chip">Dificultad progresiva</span>
+        </div>
+      </div>
+      <div class="skills__group">
+        <h3>Herramientas</h3>
+        <div class="chips">
+          <span class="chip">Git</span>
+          <span class="chip">itch.io</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section section--contact">
+    <p class="eyebrow">04 · Hablemos</p>
+    <h2 class="section__title">¿Buscas un dev Unity Jr en tu equipo?</h2>
+    <p class="contact__lead">Estoy en fase de aprendizaje activo y listo para sumar en un equipo real.</p>
+    <div class="contact__links">
+      <a href="mailto:scandelillo@gmail.com" class="btn btn--primary">scandelillo@gmail.com</a>
+      <a href="https://github.com/scandelillo" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub ↗</a>
+      <a href="https://scandelillo.itch.io" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">itch.io ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Santiago Romero Alzate — construido con HTML y CSS, alojado en GitHub Pages.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
