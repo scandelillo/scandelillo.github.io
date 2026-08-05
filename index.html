@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Santiago Romero Alzate — Desarrollador Unity Jr</title>
-<meta name="description" content="Portafolio de Santiago Romero Alzate, desarrollador Unity Jr. Proyectos, habilidades y contacto.">
+<title>Santiago Romero Alzate — Desarrollador Unity</title>
+<meta name="description" content="Portafolio de Santiago Romero Alzate, desarrollador Unity. Proyectos, habilidades y contacto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -31,10 +31,10 @@
   <!-- HERO -->
   <section id="top" class="hero">
     <div class="hero__text">
-      <p class="eyebrow">Desarrollador Unity · Jr Programmer</p>
+      <p class="eyebrow">Desarrollador Unity · Programmer</p>
       <h1 class="hero__title">Diseño mecánicas de juego,<br> un impulso a la vez.</h1>
       <p class="hero__lead">
-        Estudiante del curso Unity Jr Programmer, construyendo juegos 2D
+        Estudiante del bootcamp de Generation, construyendo videojuegos
         desde cero: física de colisiones, spawn de objetos, power-ups
         e IA básica de enemigos. Cada proyecto es un nuevo intento de
         subir un poco más alto sin explotar en el intento.
@@ -104,36 +104,123 @@
     <div class="projects">
 
       <article class="project-card">
-        <div class="project-card__tag project-card__tag--done">Terminado</div>
-        <h3 class="project-card__title">Globo Flotante</h3>
-        <p class="project-card__desc">
-          Un globo que sube con impulso, debe esquivar bombas y recolectar
-          monedas en el camino. El proyecto insignia de mi paso por el
-          curso: mecánicas de física, spawn de obstáculos y recompensas,
-          y control de dificultad progresiva.
-        </p>
-        <ul class="project-card__features">
-          <li><span class="dot dot--coin"></span> Recolección de monedas</li>
-          <li><span class="dot dot--bomb"></span> Obstáculos que hay que esquivar</li>
-          <li><span class="dot dot--impulse"></span> Control por impulso físico</li>
-        </ul>
-        <div class="project-card__links">
-          <a href="https://scandelillo.itch.io/globo-flotante" target="_blank" rel="noopener noreferrer" class="btn btn--small btn--primary">
-            Jugar en itch.io ↗
-          </a>
-        </div>
+          <div class="project-card__tag project-card__tag--done">Terminado · Game Jam</div>
+
+          <h3 class="project-card__title">Pigmenterra</h3>
+
+          <div class="project-gallery">
+              <img
+                  class="project-gallery__main project-gallery__main--contain"
+                  src="assets/pigmenterra/cover.png"
+                  alt="Gameplay de Pigmenterra">
+
+              <div class="project-gallery__thumbs">
+                  <img class="active" src="assets/pigmenterra/combat.png" alt="Gameplay principal">
+                  <img src="assets/pigmenterra/1.png" alt="Combate">
+                  <img src="assets/pigmenterra/2.png" alt="Cambio de color">
+                  <img src="assets/pigmenterra/3.png" alt="Vista isométrica">
+              </div>
+          </div>
+
+          <p class="project-card__desc">
+              Juego isométrico construido durante una Game Jam, donde el combate
+              se resuelve adaptando tu color para atacar y defenderte: cada tono
+              da ventajas distintas, pero mezclarlos mal juega en tu contra.
+          </p>
+
+          <h4 class="project-card__subhead">Mis roles en el desarrollo</h4>
+
+          <p class="project-card__placeholder">
+              Único programador del equipo. Implementé el sistema de combate
+              basado en colores y el movimiento del personaje, resolviendo un
+              bug de interferencia entre el Animator y el Rigidbody que rompía
+              el movimiento lateral.
+          </p>
+
+          <ul class="project-card__features">
+              <li><span class="dot dot--impulse"></span> Vista isométrica</li>
+              <li><span class="dot dot--coin"></span> Combate basado en colores</li>
+              <li><span class="dot dot--bomb"></span> Físicas con Rigidbody</li>
+          </ul>
+
+          <div class="project-card__links">
+              <a href="https://dispearin.itch.io/pigmenterra"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--small btn--primary">
+                  Jugar en itch.io ↗
+              </a>
+          </div>
+      </article>
+
+      <article class="project-card">
+          <div class="project-card__tag project-card__tag--done">Terminado · Game Jam</div>
+
+          <h3 class="project-card__title">Down the Drain</h3>
+
+          <div class="project-gallery">
+              <img
+                  class="project-gallery__main project-gallery__main--contain"
+                  src="assets/down-the-drain/cover.png"
+                  alt="Gameplay de Down the Drain">
+
+              <div class="project-gallery__thumbs">
+                  <img class="active" src="assets/down-the-drain/cover.png" alt="Gameplay">
+                  <img src="assets/down-the-drain/1.png" alt="Reparando fuga">
+                  <img src="assets/down-the-drain/2.png" alt="Esquivando obstáculos">
+                  <img src="assets/down-the-drain/3.png" alt="Menú del juego">
+              </div>
+          </div>
+
+          <p class="project-card__desc">
+              Proyecto en equipo para una Game Jam: eres un fontanero que
+              desciende sin parar por una tubería infinita, reparando fugas
+              para sumar puntos mientras esquivas obstáculos y una cámara que
+              cae cada vez más rápido.
+          </p>
+
+          <h4 class="project-card__subhead">Mis roles en el desarrollo</h4>
+
+          <p class="project-card__placeholder">
+              Programador principal. Desarrollé el movimiento del personaje
+              con el New Input System, la caída progresiva de la cámara en
+              función del puntaje, la mecánica de reparación de fugas,
+              integración del sistema de audio (música y SFX)
+              y de los menús de inicio, pausa y reinicio.
+          </p>
+
+          <ul class="project-card__features">
+              <li><span class="dot dot--impulse"></span> Descenso infinito con dificultad progresiva</li>
+              <li><span class="dot dot--coin"></span> Reparación de fugas para sumar puntos</li>
+              <li><span class="dot dot--bomb"></span> Obstáculos que esquivar en el camino</li>
+          </ul>
+
+          <div class="project-card__links">
+              <a href="https://kath-4.itch.io/down-the-drain"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--small btn--primary">
+                  Jugar en itch.io ↗
+              </a>
+          </div>
       </article>
 
       <article class="project-card project-card--wip">
         <div class="project-card__tag project-card__tag--wip">En desarrollo</div>
         <h3 class="project-card__title">Juego de Fútbol</h3>
         <p class="project-card__desc">
-          Mi proyecto actual: un juego de fútbol construido dentro del
-          curso Unity Jr Programmer. Todavía no está pulido, pero ya
+          Mi proyecto actual: un juego de fútbol construido dentro de mi
+          bootcamp de Generation. Todavía no está pulido, pero ya
           tiene lógica de colisiones, spawn de balón, power-ups y una
           IA de enemigo que aumenta de velocidad de forma progresiva,
           además de un dash como mecánica extra.
         </p>
+
+        <h4 class="project-card__subhead">Mis roles en el desarrollo</h4>
+        <p class="project-card__placeholder">
+          En este juego también fuí el único programador, encargado del desarrollo y aplicacion de mecánicas para las esferas y sus powerups.
+        </p>
+
         <ul class="project-card__features">
           <li><span class="dot dot--impulse"></span> Física de colisiones del balón</li>
           <li><span class="dot dot--coin"></span> Power-ups en juego</li>
@@ -141,6 +228,21 @@
         </ul>
         <div class="project-card__links">
           <span class="wip-note">Trabajo en curso — vuelve pronto por la jugada completa.</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card--minor">
+        <div class="project-card__minor-info">
+          <div class="project-card__tag project-card__tag--minor">Proyecto inicial</div>
+          <h3 class="project-card__title project-card__title--small">Globo Flotante</h3>
+          <p class="project-card__desc project-card__desc--small">
+            Mi primer proyecto en Unity: un globo que sube esquivando bombas y recolectando monedas en el camino.
+          </p>
+        </div>
+        <div class="project-card__links">
+          <a href="https://scandelillo.itch.io/globo-flotante" target="_blank" rel="noopener noreferrer" class="btn btn--small btn--ghost">
+            Jugar ↗
+          </a>
         </div>
       </article>
 
@@ -169,6 +271,7 @@
           <span class="chip">Power-ups</span>
           <span class="chip">IA básica de enemigos</span>
           <span class="chip">Dificultad progresiva</span>
+          <span class="chip">New Input System</span>
         </div>
       </div>
       <div class="skills__group">
@@ -184,12 +287,13 @@
   <!-- CONTACTO -->
   <section id="contacto" class="section section--contact">
     <p class="eyebrow">04 · Hablemos</p>
-    <h2 class="section__title">¿Buscas un dev Unity Jr en tu equipo?</h2>
+    <h2 class="section__title">¿Buscas un dev Unity en tu equipo?</h2>
     <p class="contact__lead">Estoy en fase de aprendizaje activo y listo para sumar en un equipo real.</p>
     <div class="contact__links">
       <a href="mailto:scandelillo@gmail.com" class="btn btn--primary">scandelillo@gmail.com</a>
       <a href="https://github.com/scandelillo" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub ↗</a>
       <a href="https://scandelillo.itch.io" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">itch.io ↗</a>
+      <a href="https://www.linkedin.com/in/santiago-romero-unity-gamedev/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">LinkedIn ↗</a>
     </div>
   </section>
 

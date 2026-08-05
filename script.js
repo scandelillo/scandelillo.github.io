@@ -44,3 +44,35 @@ const highlightNav = () => {
 };
 
 window.addEventListener('scroll', highlightNav, { passive: true });
+
+
+// ===============================
+// Project Galleries
+// ===============================
+
+document.querySelectorAll(".project-gallery").forEach(gallery => {
+
+    const mainImage = gallery.querySelector(".project-gallery__main");
+    const thumbs = gallery.querySelectorAll(".project-gallery__thumbs img");
+
+    thumbs.forEach(thumb => {
+
+        thumb.addEventListener("click", () => {
+
+            // Actualizar imagen principal
+            mainImage.classList.add("fade");
+
+            setTimeout(() => {
+                mainImage.src = thumb.src;
+                mainImage.classList.remove("fade");
+            }, 120);
+
+            // Actualizar miniatura activa
+            thumbs.forEach(t => t.classList.remove("active"));
+            thumb.classList.add("active");
+
+        });
+
+    });
+
+});
